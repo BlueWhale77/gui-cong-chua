@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- 声明文档类型为 HTML5，告诉浏览器用最新的标准来解析这个网页 -->
+
+<html lang="zh-CN">
+<!-- html 标签是整个网页的根元素，lang="zh-CN" 表示这是一个简体中文网页 -->
+
+<head>
+    <!-- head 标签包含网页的元数据（metadata），这些内容不会直接显示在页面上 -->
+
+    <meta charset="UTF-8">
+    <!-- 设置字符编码为 UTF-8，支持中文等各种语言字符 -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 视口设置，让网页在手机上也能正常显示，width=device-width 表示宽度等于设备宽度 -->
+
+    <title>hu i mai công chúa</title>
+    <!-- 网页标题，会显示在浏览器标签页上 -->
+
+    <link rel="stylesheet" href="totinh.css">
+    <!-- 引入外部 CSS 样式文件，用来美化网页 -->
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!-- 设置网页图标（favicon），显示在浏览器标签页的标题前面 -->
+</head>
+
+<body>
+    <div id="nameInput" class="container">
+
+        <p class="notice">ฅ•ω•ฅ Công Chúa Nhập Tên Mình Vào Đây ĐIIII</p>
+        <!-- p 标签表示段落（paragraph） -->
+        <!-- class="notice" 给这个段落一个类名，可以在 CSS 中统一设置样式 -->
+
+        <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmtxdGFqZ3F4cDdhYndnYXgwYmNsdXcwNzJrYnN4aTNqbjNsZXJ1OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/d37mEpcaGP3pudPoho/giphy.gif" alt="moa moa">
+        <p>Lý Tun đây</p>
+
+        <h1>Công chúa thấy bạn Tuân Toi Te sao ạ？<span>(*>﹏<*)′</span>
+        </h1>
+        <!-- h1 是一级标题，字体最大最重要 -->
+        <!-- span 是行内元素，用来包裹一小段文字，方便单独设置样式 -->
+
+        <p>hmm...liệu có đạt được kì vọng của công chúa đây không taa</p>
+        <!-- 提示文字 -->
+
+        <input type="text" id="username" placeholder="nhập câu trả lời đây nhá~">
+        <button id="confirm">Gửi đi nhó</button>
+        <!-- button 是按钮，id="confirm" 方便 JavaScript 监听点击事件 -->
+    </div>
+
+    <!-- ==================== 第二个页面：表白页面 ==================== -->
+    <div id="confession" class="container" style="display: none;">
+        <!-- 表白页面容器，初始也是隐藏的 -->
+        <!-- class="container" 应用通用的容器样式 -->
+
+        <img id="mainImage" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm0zOXhxNXV3bWs0bTF1YWkzZm9vZ25nbnlsNnVvbDgwcHlvN2Z6dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/x2GRI1mBm4kBXv0njJ/giphy.gif" alt="wao">
+        <!-- 主图片，id="mainImage" 方便 JavaScript 动态更换图片 -->
+
+        <h1 id="question">Làm ngừi iu tớ nháa？</h1>
+        <!-- 表白问题，id="question" 方便 JavaScript 动态修改文字（加上用户名） -->
+
+        <div>
+            <!-- 用一个 div 包裹两个按钮，方便布局 -->
+            <button id="yes">TỚ ĐÝ</button>
+            <!-- "可以"按钮，点击后进入成功页面 -->
+
+            <button id="no">CHÊ</button>
+            <!-- "不要"按钮，点击后会触发有趣的挤压效果 -->
+        </div>
+    </div>
+
+    <!-- ==================== 第三个页面：表白成功页面 ==================== -->
+    <div id="success" style="display: none;">
+        <!-- 成功页面容器，初始也是隐藏的 -->
+
+        <h1 id="successText"></h1>
+        <!-- 成功文字，id="successText" 方便 JavaScript 动态设置内容 -->
+        <!-- 注意这里是空的，内容会由 JavaScript 动态填充 -->
+
+        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJydHh5NGxsem9ka2sxMmRrOGliaDV5OGczYTR4aGU2amlqbDFxMSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/9PaZX8Np5vwJGrg4L0/giphy.gif" alt="拥抱">
+        <!-- 拥抱图片，表示表白成功 -->
+    </div>
+
+    <script src="totinh.js"></script>
+    <!-- 引入外部 JavaScript 文件，用来实现网页的交互功能 -->
+    <!-- 放在 body 结束标签前，确保 HTML 元素都加载完成后再执行 JavaScript -->
+</body>
+
+</html>
